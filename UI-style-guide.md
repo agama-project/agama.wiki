@@ -15,7 +15,7 @@ Since the ultimate goal is a light, intuitive, and self-explanatory interface, w
 
 * When possible, use [PatternFly](https://www.patternfly.org/v4) as component library 
 
-  But not for laying out these components, unless we found https://github.com/openSUSE/agama/pull/391 became no longer relevant or does not pay off.
+  But not for laying out components, unless we find https://github.com/openSUSE/agama/pull/391 became no longer relevant or does not pay off.
 
 * Avoid collisions with underlying technologies or tools when naming a component **unless it is just a wrapper**.
 

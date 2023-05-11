@@ -17,6 +17,8 @@ Since the ultimate goal is a light, intuitive, and self-explanatory interface, w
 
   But not for laying out components, unless we find https://github.com/openSUSE/agama/pull/391 became no longer relevant or does not pay off.
 
+* When writing a component, have a look at [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/), specially the [Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/) section to see if there is something applicable 
+
 * Avoid collisions with underlying technologies or tools when naming a component **unless it is just a wrapper**.
 
   I.e., do not name it `Details` (HTML has the [`<details>`](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element) disclosure element) or `Tooltip` (PatternFly already provides [one](https://www.patternfly.org/v4/components/tooltip/))

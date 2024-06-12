@@ -2,7 +2,7 @@
 
 Currently the Agama Live ISO can only install from online repositories. For installing openSUSE Tumbleweed it is OK, but if you want to present demo at a conference then using an online repository might be a problem because of slow/not responsive internet.
 
-For testing purposes we created a special Live DVD which installs packages from the second DVD drive. Which means that the installation is basically limited to virtual machines as recent physical machines usually do not include even a single DVD drive.
+For testing purposes we created a special Live DVD which installs packages from the second DVD drive. The recent physical machines usually do not include even a single DVD drive, but it should work with USB flash disks as well.
 
 ## Testing
 

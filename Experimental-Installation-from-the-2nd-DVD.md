@@ -24,4 +24,4 @@ To test the offline installation follow these steps:
 
 ## Implementation
 
-The trick is to change the URLs in the product definitions from `https://download.opensuse.org/...` to `dvd:/?devices=/dev/disk/by-label/openSUSE-Tumbleweed-DVD-x86_64`, see the details in the [full diff in Git](https://github.com/openSUSE/agama/compare/install_from_2nd_DVD?expand=1).
+The trick is to change the URLs in the product definitions from `https://download.opensuse.org/...` to `hd:/?device=/dev/disk/by-label/openSUSE-Tumbleweed-DVD-x86_64`, see the details in the [full diff in Git](https://github.com/openSUSE/agama/compare/install_from_2nd_DVD?expand=1).

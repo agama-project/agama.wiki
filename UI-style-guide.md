@@ -8,14 +8,7 @@ Since the ultimate goal is a light, intuitive, and self-explanatory interface, w
 ---
 
 
-
-* Use [CUBE](https://cube.fyi/) CSS methodology
-
-  We are not there yet, but the idea is to follow it.
-
 * When possible, use [PatternFly](https://www.patternfly.org/v4) as component library 
-
-  But not for laying out components, unless we find https://github.com/openSUSE/agama/pull/391 became no longer relevant or does not pay off.
 
 * When writing a component, have a look at [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/), specially the [Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/) section to see if there is something applicable 
 

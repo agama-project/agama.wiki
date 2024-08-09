@@ -2,3 +2,7 @@ Agama is a new Linux installer born at the core of the YaST team. It is designed
 
 This wiki is intended to collect helpful information for users and developers.
 
+Agama at openSUSE Conference 2024
+
+* Video: [Agama in action](https://media.ccc.de/v/4560-agama-in-action)
+* Video: [The future of Agama and openSUSE](https://media.ccc.de/v/4557-the-future-of-agama-and-opensuse)
